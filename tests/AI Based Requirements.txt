@@ -1,0 +1,87 @@
+Req1: Login Checks
+
+Prepare a requirement document in "BookMarket" folder in markdown file as 
+"Login Functionality" for the application home page and check the title of the
+home page in the project "playwrightAIBasedTesting" with respect to below details:
+
+Application URL : https://book-market-virid.vercel.app/login
+Username : student@bookmarket.com
+Password : password123
+
+
+Consider the requirement and generate all possible Test Scenarios and Test Cases 
+based on Negative and Postitive Checks
+And generate a markdown file in "LoginTestCases" folder
+
+Consider Test Scenarios and Test Cases and execute the application using 
+typescript playwright spec file in tests folder and capture the screenshots in 
+"TestEvidences" folder with test case wise screenshots.
+
+
+Req2: 
+
+Preparae a requirement document in "SecondYearEEE" folder in markdown file as
+"Second_Year_EEEBook" with below steps:
+
+
+Application URL : https://book-market-virid.vercel.app/login
+Username : student@bookmarket.com
+Password : password123
+
+Step1: Login into the application
+Step2: Click on left panel EEE link
+Step3: Click on 2nd year radio button
+Step4: Click on Add button for the book "Electrical Machines-II"
+Step5: Click on Cart on top right panel
+Step6: Check the title aftet navigate to Cart
+
+follow above steps for the project "playwrightAIBasedTesting"
+
+Consider the requirement and generate all possible Test Scenarios and Test Cases
+based on negative and positive checks
+And generate a markdown file in "SecondYearEEETestCases" folder.
+
+
+Consider Test Scenarios and Test Cases and execute the application using 
+typescript playwright spec file in tests folder and capture the screenshots in 
+"TestEvidences" folder with test case wise screenshots
+
+
+Req3:
+
+Preparae a requirement document in "OrderSumary" folder in markdown file as
+"Order_Placed" with below steps:
+
+
+Application URL : https://book-market-virid.vercel.app/login
+Username : student@bookmarket.com
+Password : password123
+
+Step1: Login into the application
+Step2: Click on left panel EEE link
+Step3: Click on 2nd year radio button
+Step4: Click on Add button for the book "Electrical Machines-II"
+Step5: Click on Cart on top right panel
+Step6: Select FLAT50 discount coupon from right side and click on apply.
+Step7: Click on Proceed to Checkout
+Step8: Under checkout page fill below details:
+		Full Name : Srinivas
+		Street address : Road no 5, Temple street, Hyderabad
+		Pincode : 500090
+		Phone : 9876543211
+Step9: Continue to Payment 
+Step10: Click on Cash on Delivery
+Step11: Place order
+Step12: Check the title after click on place order
+
+
+	  
+Consider the requirement and generate all possible Test Scenarios and Test Cases
+based on negative and positive checks
+And generate a markdown file in "Order_Placed_TestCases" folder.
+
+Consider Test Scenarios and Test Cases and execute the application using 
+typescript playwright spec file in tests folder and capture the screenshots in 
+"TestEvidences" folder with test case wise screenshots
+
+https://github.com/SRINIVASARAO402/PlaywrightAIBasedTesting
